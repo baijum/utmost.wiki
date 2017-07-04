@@ -11,3 +11,8 @@ Welcome to the utmost wiki!
 * https://www.youtube.com/watch?v=54bo1qaHAfk
 * https://lagunita.stanford.edu/courses/Engineering/Compilers/Fall2014/info
 * https://www.tutorialspoint.com/compiler_design/index.htm
+* http://wiki.c2.com/?ImplementingLisp
+* http://www.buildyourownlisp.com/
+* https://mitpress.mit.edu/books/elements-computing-systems
+* http://nand2tetris.org
+* https://github.com/aalhour/awesome-compilers
