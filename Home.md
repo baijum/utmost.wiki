@@ -19,6 +19,8 @@ Welcome to the utmost wiki!
 
 ## Assembly
 
+* http://cs.lmu.edu/~ray/notes/gasexamples/
+
 * https://www.youtube.com/watch?v=xOm_jOeip_c
 * https://www.youtube.com/watch?v=LbptX5Ac74s
 * https://www.youtube.com/watch?v=H4Z0S9ZbC0g
