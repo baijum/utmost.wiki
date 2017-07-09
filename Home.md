@@ -16,3 +16,18 @@ Welcome to the utmost wiki!
 * https://mitpress.mit.edu/books/elements-computing-systems
 * http://nand2tetris.org
 * https://github.com/aalhour/awesome-compilers
+
+## Assembly
+
+* https://www.youtube.com/watch?v=xOm_jOeip_c
+* https://www.youtube.com/watch?v=LbptX5Ac74s
+* https://www.youtube.com/watch?v=H4Z0S9ZbC0g
+* https://www.youtube.com/watch?v=3ulCFewbj-I
+* https://www.youtube.com/watch?v=cATBah30jk0
+* https://www.youtube.com/watch?v=sDv73otxwPk
+* https://www.youtube.com/watch?v=zUNu0glHMwI
+* https://www.youtube.com/watch?v=6ipFf3vLifU
+* https://www.youtube.com/watch?v=HXYhBCpDoVc
+* https://www.youtube.com/watch?v=mM35VuJgjeA
+* https://www.youtube.com/watch?v=75gBFiFtAb8
+* https://www.youtube.com/watch?v=ViNnfoE56V8
